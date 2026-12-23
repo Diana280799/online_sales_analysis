@@ -1,3 +1,6 @@
+import random
+from cart import Cart
+
 from product import Product
 from product_manager import ProductManager
 
@@ -14,3 +17,16 @@ manager.display_products()
 
 total = manager.total_inventory_value()
 print(f"Total inventory value: {total:.2f} EUR")
+
+cart = Cart()
+
+selected_products = random.sample(manager.products, 3)
+
+for product in selected_products:
+    cart.add_product(product)
+    
+print("Shopping cart:")
+cart.display_cart()
+
+cart_total = cart.total_cart_value()
+print(f"Total cart value: {cart_total:.2f} EUR")
