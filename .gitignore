@@ -1,0 +1,12 @@
+# Confidential configuration
+config.json
+
+# Assignment screenshots
+Schreenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Python cache
+__pycache__/
+*.pyc
