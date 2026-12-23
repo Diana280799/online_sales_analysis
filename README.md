@@ -16,7 +16,7 @@ using Object-Oriented Programming (OOP) and Git.
 - Adds products to the inventory.
 - Displays available products.
 - Calculates total inventory value.
-- Remove products by name.
+- Removes products by name.
 
 ### Cart 
 - Adds products to the shopping cart.
